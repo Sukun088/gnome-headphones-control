@@ -40,7 +40,7 @@ msgid "Volume down"
 msgstr "خفض الصوت"
 
 msgid "Switch noise mode"
-msgstr "تبديل وضع التحكم في الضوضاء"
+msgstr "تبديل وضع الضوضاء"
 
 msgid "Voice assistant"
 msgstr "المساعد الصوتي"
