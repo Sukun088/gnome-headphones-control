@@ -25,7 +25,7 @@ msgid "None"
 msgstr "Нет"
 
 msgid "Play / pause"
-msgstr "Воспроизведение / пауза"
+msgstr "Пуск / пауза"
 
 msgid "Next track"
 msgstr "Следующий трек"
@@ -94,7 +94,7 @@ msgid "Connect the headphones to change their touch controls."
 msgstr "Подключите наушники, чтобы изменить сенсорное управление."
 
 msgid "Shortcuts"
-msgstr "Сочетания клавиш"
+msgstr "Клавиши"
 
 msgid "Keyboard shortcuts"
 msgstr "Сочетания клавиш"
@@ -169,7 +169,7 @@ msgid "Connected"
 msgstr "Подключено"
 
 msgid "Not connected, last seen levels"
-msgstr "Наушники не подключены. Показан последний известный заряд."
+msgstr "Не подключено, последние данные"
 
 msgid "not seen yet"
 msgstr "ещё нет данных"
